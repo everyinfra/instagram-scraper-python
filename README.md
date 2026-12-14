@@ -15,17 +15,17 @@ python main.py posts natgeo --limit 30 --out posts.csv
 python main.py post https://www.instagram.com/p/<shortcode>/ --out post.json
 ```
 
-Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python#quickstart). Without `--out`, the script prints the first three rows as JSON.
+Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_quickstart#quickstart). Without `--out`, the script prints the first three rows as JSON.
 
 ## Price
 
 | Call | Price per 1,000 calls | Rows per call |
 |---|---|---|
-| [`instagram/user_posts`](https://everyinfra.com/en/instagram-api/user_posts?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python) | $0.56 | 30 in our test |
-| [`instagram/post`](https://everyinfra.com/en/instagram-api/post?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python) | $0.56 | 1 in our test |
+| [`instagram/user_posts`](https://everyinfra.com/en/instagram-api/user_posts?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_pricing) | $0.56 | 30 in our test |
+| [`instagram/post`](https://everyinfra.com/en/instagram-api/post?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_pricing) | $0.56 | 1 in our test |
 
 - You pay per call, not per month. Failed calls and empty results are not charged.
-- New accounts get $1 of trial credit. It is valid for 24 hours and needs no card. See [pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python) for how to claim it.
+- New accounts get $1 of trial credit. It is valid for 24 hours and needs no card. See [pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_pricing) for how to claim it.
 
 ## What you get
 
@@ -53,7 +53,7 @@ Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_sour
 
 Also returned, named as on the platform: `width`, `height`, `is_comments_disabled`, `top_comments`.
 
-Full parameter list: [Instagram user posts API](https://everyinfra.com/en/instagram-api/user_posts?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python).
+Full parameter list: [Instagram user posts API](https://everyinfra.com/en/instagram-api/user_posts?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_user_posts).
 
 ### `post`
 
@@ -79,7 +79,7 @@ Full parameter list: [Instagram user posts API](https://everyinfra.com/en/instag
 
 Also returned, named as on the platform: `width`, `height`, `is_comments_disabled`, `top_comments`.
 
-Full parameter list: [Instagram post API](https://everyinfra.com/en/instagram-api/post?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python).
+Full parameter list: [Instagram post API](https://everyinfra.com/en/instagram-api/post?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_post).
 
 ## Tested
 
@@ -120,11 +120,11 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 
 - Slow actions (Instagram `user_posts`, for example) answer with a `job_id`. The script polls `GET /api/v1/jobs/{job_id}` every 5 seconds; polling is free.
 - Errors come back as JSON with a code, a message and whether you were charged. A missing parameter returns 422 before any charge.
-- The same key also works over MCP for Claude, Cursor and other AI agents: [docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python).
+- The same key also works over MCP for Claude, Cursor and other AI agents: [docs](https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_how_it_works).
 
 ## More
 
-- [Instagram API on EveryInfra](https://everyinfra.com/en/instagram-api?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python): every Instagram action, with prices and live health
+- [Instagram API on EveryInfra](https://everyinfra.com/en/instagram-api?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_more): every Instagram action, with prices and live health
 - Other examples: [google-maps-scraper](https://github.com/everyinfra/google-maps-scraper) · [tiktok-trends-api](https://github.com/everyinfra/tiktok-trends-api) · [tiktok-scraper-python](https://github.com/everyinfra/tiktok-scraper-python) · [douyin-api-python](https://github.com/everyinfra/douyin-api-python)
 
 <!-- company-info -->
