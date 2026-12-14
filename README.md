@@ -1,5 +1,9 @@
 # Instagram Scraper Python
 
+> **This repo has moved to [instagram-api](https://github.com/everyinfra/instagram-api).** It is archived and no longer updated.
+>
+> **已并入 [instagram-api](https://github.com/everyinfra/instagram-api)**，这个仓不再更新。
+
 Scrape Instagram posts with Python. Give a public account such as natgeo and get its recent posts with caption, likes, comments, views, media URLs and hashtags, or fetch single posts by URL. No login, no browser and no proxy: the script sends one request to the EveryInfra API and waits for the result.
 
 Also covers: scrape Instagram posts with Python, Instagram scraper API.
@@ -24,8 +28,7 @@ Get an API key: [everyinfra.com/en/docs](https://everyinfra.com/en/docs?utm_sour
 | [`instagram/user_posts`](https://everyinfra.com/en/instagram-api/user_posts?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_pricing) | $0.56 | 30 in our test |
 | [`instagram/post`](https://everyinfra.com/en/instagram-api/post?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_pricing) | $0.56 | 1 in our test |
 
-- You pay per call, not per month. Failed calls and empty results are not charged.
-- New accounts get $1 of trial credit. It is valid for 24 hours and needs no card. See [pricing](https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=instagram-scraper-python&utm_content=en_pricing) for how to claim it.
+- You pay per call, not per month. Failed calls are not charged.
 
 ## What you get
 
